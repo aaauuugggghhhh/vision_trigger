@@ -38,7 +38,19 @@ vision_trigger/
 
 ## ⚡ Quick Start
 
-1. **Install Dependencies:**
+> [!IMPORTANT]
+> **Python Version:** Use **Python 3.9, 3.10, or 3.11**. These versions have the best compatibility with the current MediaPipe and PyTorch release binaries for Windows.
+
+1. **Create and Activate a Virtual Environment:**
+   ```bash
+   # Create a virtual environment
+   python -m venv .venv
+   
+   # Activate it (Windows)
+   .venv\Scripts\activate
+   ```
+
+2. **Install Dependencies:**
    ```bash
    pip install ultralytics mediapipe opencv-python torch torchvision
    ```
